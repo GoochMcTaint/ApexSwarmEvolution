@@ -1,9 +1,10 @@
 # Apex Swarm: Evolution
 
-A 2v2 sci-fi swarm strategy game for Windows. Start with a handful of Skitterlings, evolve through 18 tiers of
+A 2v2 sci-fi swarm strategy game for Windows and Linux. Start with a handful of Skitterlings, evolve through 18 tiers of
 units, and defend your Drop Frigates. Play with friends, with bots filling any empty seats.
 
-**[Download for Windows](https://github.com/GoochMcTaint/ApexSwarmEvolution/raw/main/apex-swarm-windows.zip)**
+**[Download for Windows](https://github.com/GoochMcTaint/ApexSwarmEvolution/raw/main/apex-swarm-windows.zip)** ·
+**[Download for Linux](https://github.com/GoochMcTaint/ApexSwarmEvolution/raw/main/ApexSwarm-Linux.AppImage)**
 
 ![A late battle between giant units](images/battle.png)
 
@@ -11,9 +12,18 @@ units, and defend your Drop Frigates. Play with friends, with bots filling any e
 
 ## Install
 
+### Windows
+
 1. Download `apex-swarm-windows.zip` from the link above.
 2. Extract the whole folder. The game needs the `.dll` file next to it.
 3. Open `ApexSwarm.exe`. Windows may warn that it doesn't recognize the app, because it isn't signed.
+
+### Linux (64-bit)
+
+1. Download `ApexSwarm-Linux.AppImage` from the link above. The whole game is in this one file.
+2. Allow it to run: right-click it, open Properties, and turn on "Executable as program" (or similar). In a terminal:
+   `chmod +x ApexSwarm-Linux.AppImage`
+3. Double-click it, or run `./ApexSwarm-Linux.AppImage`. If it complains about FUSE, add `--appimage-extract-and-run`.
 
 ## Play with friends
 
@@ -37,6 +47,7 @@ see each other's IP addresses.
 | Mouse at a screen edge, or arrow keys | Look around |
 | Mouse wheel | Zoom |
 | Space | Pause (with friends, only the host can) |
+| M | Sound on or off |
 | F11, F10 | Full screen or window, leave the match |
 
 ## How to win
