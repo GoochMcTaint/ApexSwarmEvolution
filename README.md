@@ -3,7 +3,7 @@
 A 2v2 sci-fi swarm strategy game for Windows. Start with a handful of Skitterlings, evolve through 18 tiers of
 units, and defend your Drop Frigates. Play with friends, with bots filling any empty seats.
 
-**[Download the latest version](https://github.com/GoochMcTaint/ApexSwarmEvolution/releases/latest)**
+**[Download for Windows](https://github.com/GoochMcTaint/ApexSwarmEvolution/raw/main/apex-swarm-windows.zip)**
 
 ![A late battle between giant units](images/battle.png)
 
